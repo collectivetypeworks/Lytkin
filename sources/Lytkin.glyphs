@@ -1,6 +1,12 @@
 {
 .appVersion = "3532";
 .formatVersion = 3;
+DisplayStrings = (
+"AÁĂÂÄǞÀĀĄÅÃÆBCĆꞒČÇĊDĎḐĐÐEÉĚÊËĖÈĒĘƏƷǮFGĞǦĢĠǤHĦIĲÍÎÏİÌĪĮJ/Jacute KǨĶLĹĽĻŁMNŃŇŅꞐÑŊOÓÔÖȮȰÒŐŌØÕȬŒPÞQRŔŘŖSŚŠŞȘẞꞨTŦŤŢȚUÚÛÜÙŰŪŲŮVWẂŴẄẀXYÝŶŸỲZŹŽⱫŻƵ/Ccedilla.loclFRA/Scedilla.loclTRK/E.ss02/Ezh.ss02/F.ss02/L.ss02/Lcaron.ss02/Lcommaaccent.ss02/Lslash.ss02/T.ss02/Tcaron.ss02/Tcedilla.ss02/Z.ss02/Zacute.ss02/Zcaron.ss02/Zdescender.ss02/Zstroke.ss02/M.ss04/K.ss06/Kcaron.ss06/Kcommaaccent.ss06 ʙaáăâäǟàāąåãæbcćꞓčçċdďḑđðeéěêëėèēęəʒǯfgğǧģġǥhħiıíîï/idotaccent ìīįĳjȷ/jacute kǩķlĺľļłmnńňņꞑñŋoóôöȯȱòőōøõȭœpþqrŕřŗsśšşșßꞩtŧťţțuúûüùűūųůvwẃŵẅẁxyýŷÿỳzźžⱬżƶ/ccedilla.loclFRA/scedilla.loclTRK/z.ss02/zacute.ss02/zcaron.ss02/zdescender.ss02/zdotaccent.ss02/zstroke.ss02/a.ss03/aacute.ss03/abreve.ss03/acircumflex.ss03/adieresis.ss03/adieresismacron.ss03/agrave.ss03/amacron.ss03/aogonek.ss03/aring.ss03/atilde.ss03/ae.ss03/k.ss06/kcaron.ss06/kcommaaccent.ss06 ªºАБВГЃҐҒДЕЀЁЖЗИЙҊЍКЌЛМНОПРСТУЎФХЦЧШЩЏЬЫЪЉЊЅЄЭІЇЈЋЮЯЂҖҘҚҢҤԤҪҮҰҲҶҺӃӅӇӉӍӐӒӘӚӜӞӢӤӦӨӪӬӮӰӴӸӼԀԂԄԆԈԊԌԎԐҌҎᲉԮ/Imacron-cy.001/Idieresis-cy.001/Be-cy.ss02/Ge-cy.ss02/Gje-cy.ss02/Geupturn-cy.ss02/Gestroke-cy.ss02/Ie-cy.ss02/Io-cy.ss02/Ii-cy.ss02/Iishort-cy.ss02/En-cy.ss02/Te-cy.ss02/Hardsign-cy.ss02/Endescender-cy.ss02/EnGe-cy.ss02/Enhook-cy.ss02/Entail-cy.ss02/Kominje-cy.ss02/Komitje-cy.ss02/De-cy.ss04/El-cy.ss04/Em-cy.ss04/Lje-cy.ss04/Eltail-cy.ss04/Komilje-cy.ss04/Te-cy.ss05/Zhe-cy.ss06/Ka-cy.ss06/Kje-cy.ss06/Zhedescender-cy.ss06/Kadescender-cy.ss06/Kahook-cy.ss06/Zhedieresis-cy.ss06/Komidje-cy.ss07/Komizje-cy.ss07/Komilje-cy.ss07/Kominje-cy.ss07/Komisje-cy.ss07/Komitje-cy.ss07/Eldescender-cy.ss04/Yi_Yi-cy.liga абвгѓґғдеѐёжзийҋѝкќлмнопрстуўфхцчшщџьыъљњѕєэіїјћюяђҗҙқңҥԥҫүұҳҷһӄӆӈӊӎӑӓәӛӝӟӣӥӧөӫӭӯӱӵӹӽԁԃԅԇԉԋԍԏԑҍҏᲊԯ/ge-cy.ss02/gje-cy.ss02/geupturn-cy.ss02/gestroke-cy.ss02/ii-cy.ss02/iishort-cy.ss02/en-cy.ss02/te-cy.ss02/hardsign-cy.ss02/enge-cy.ss02/imacron-cy.ss02/idieresis-cy.ss02/komitje-cy.ss02/a-cy.ss03/abreve-cy.ss03/adieresis-cy.ss03/de-cy.ss04/el-cy.ss04/em-cy.ss04/lje-cy.ss04/eltail-cy.ss04/komilje-cy.ss04/te-cy.ss05/zhe-cy.ss06/ka-cy.ss06/kje-cy.ss06/zhedescender-cy.ss06/kadescender-cy.ss06/kahook-cy.ss06/zhedieresis-cy.ss06/komidje-cy.ss07/komizje-cy.ss07/komilje-cy.ss07/kominje-cy.ss07/komisje-cy.ss07/komitje-cy.ss07/eldescender-cy.ss04",
+"ĳн
+ijн
+i/jacute н"
+);
 axes = (
 {
 name = Weight;
@@ -32206,7 +32212,7 @@ color = 9;
 glyphname = kcaron;
 kernLeft = l;
 kernRight = k;
-lastChange = "2026-11-26 13:02:02 +0000";
+lastChange = "2026-12-08 11:18:06 +0000";
 layers = (
 {
 layerId = "8545119E-C153-4816-AE2E-8AF5DF255864";
@@ -85507,7 +85513,7 @@ unicode = 1199;
 glyphname = "ustraightstroke-cy";
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-07 22:07:06 +0000";
+lastChange = "2026-12-08 11:21:35 +0000";
 layers = (
 {
 layerId = "8545119E-C153-4816-AE2E-8AF5DF255864";
@@ -85515,6 +85521,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(280,-189,l),
 (280,0,l),
 (437,0,l),
 (437,36,l),
@@ -85529,8 +85536,7 @@ nodes = (
 (78,36,l),
 (78,0,l),
 (238,0,l),
-(238,-189,l),
-(280,-189,l)
+(238,-189,l)
 );
 }
 );
@@ -85543,6 +85549,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(375,-189,l),
+(375,-1,l),
+(526,-1,l),
+(526,109,l),
 (418,109,l),
 (585,538,l),
 (430,538,l),
@@ -85554,11 +85564,7 @@ nodes = (
 (80,109,l),
 (80,-1,l),
 (230,-1,l),
-(230,-189,l),
-(375,-189,l),
-(375,-1,l),
-(526,-1,l),
-(526,109,l)
+(230,-189,l)
 );
 }
 );
